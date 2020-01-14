@@ -10,6 +10,8 @@ Patches that fix and optimize are performed when the game loads, patches that lo
 
 ### Analyzing
 
+Don't rely entirely on the analyzer to show you exactly whats happening, there may be bugs in the logging, some things might be missed, and a lot of it won't make sense unless you really start digging into the code. But in general it can be used to help track down problems, or smooth out your game by giving you hints at what uses the most cpu like certain jobs or ticked things, so that you can then start to filter those things out of your game.
+
 The analyzing is broken up into 3 main sections, Tick, Update and GUI.
 
 Tick is anything in the game that updates on a game tick, which is affected by the game speed setting.
