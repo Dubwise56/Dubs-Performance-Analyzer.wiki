@@ -26,7 +26,7 @@ To disable specific alerts that are not needed and or consume too much cpu time,
 
 ### Graph
 
-Select an item in the list to show the graph, the yellow line is the full history of times for that profile, spikes = bad. The grey line is the total amount of memory usage over time which can help track garbage production.
+Select an item in the list to show the graph, the yellow line is the full history of saved times for that profile, spikes = bad. The grey line is the total amount of memory usage over time which can help track garbage production.
 
 ![](https://i.imgur.com/FfXousH.png)
 
