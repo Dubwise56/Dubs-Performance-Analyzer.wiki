@@ -16,13 +16,13 @@ Update is anything that updates once per frame and is not affected by game speed
 
 GUI which is things that can run more than once per frame, but get logged once per update.
 
-###Alerts
+### Alerts
 
 Do disable specific alerts that are not needed and or consume too much cpu time, open the alerts tab under update and control click to toggle alerts on and off, black highlight means its off.
 
 ![](https://i.imgur.com/AKXhlX6.png)
 
-###Graph
+### Graph
 
 Select an item in the list to show the graph, the yellow line is the full history of times for that profile, spikes = bad. The grey line is the total amount of memory usage over time which can help track garbage production.
 
