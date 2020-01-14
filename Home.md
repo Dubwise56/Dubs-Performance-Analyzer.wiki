@@ -1,4 +1,4 @@
-Welcome to the Dubs-Performance-Analyzer wiki!
+### Welcome to the Dubs-Performance-Analyzer wiki!
 
 
 To open the analyzer you must set a keybind in the games keybind settings
@@ -7,6 +7,8 @@ To open the analyzer you must set a keybind in the games keybind settings
 ![](https://i.imgur.com/atFgimL.png)
 
 Patches that fix and optimize are performed when the game loads, patches that log stats are made when the analyzer is first opened.
+
+### Analyzing
 
 The analyzing is broken up into 3 main sections, Tick, Update and GUI.
 
