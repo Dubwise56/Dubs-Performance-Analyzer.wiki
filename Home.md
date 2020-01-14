@@ -20,7 +20,7 @@ GUI which is things that can run more than once per frame, but get logged once p
 
 ### Alerts
 
-To disable specific alerts that are not needed and or consume too much cpu time, open the Alerts tab under Update and control click to toggle alerts on and off, black highlight means its off.
+To disable specific alerts that are not needed and or consume too much cpu time, open the Alerts tab under Update and control (ctrl) click to toggle alerts on and off, black highlight means its off.
 
 ![](https://i.imgur.com/AKXhlX6.png)
 
