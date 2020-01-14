@@ -1,1 +1,37 @@
 Welcome to the Dubs-Performance-Analyzer wiki!
+
+
+To open the analyzer you must set a keybind in the games keybind settings
+
+![](https://i.imgur.com/FzGyfuB.png)
+![](https://i.imgur.com/atFgimL.png)
+
+Patches that fix and optimize are performed when the game loads, patches that log stats are made when the analyzer is first opened.
+
+The analyzing is broken up into 3 main sections, Tick, Update and GUI.
+
+Tick is anything in the game that updates on a game tick, which is affected by the game speed setting.
+
+Update is anything that updates once per frame and is not affected by game speed.
+
+GUI which is things that can run more than once per frame, but get logged once per update.
+
+Alerts### 
+
+Do disable specific alerts that are not needed and or consume too much cpu time, open the alerts tab under update and control click to toggle alerts on and off, black highlight means its off.
+
+![](https://i.imgur.com/AKXhlX6.png)
+
+Graph### 
+
+Select an item in the list to show the graph, the yellow line is the full history of times for that profile, spikes = bad. The grey line is the total amount of memory usage over time which can help track garbage production.
+
+![](https://i.imgur.com/FfXousH.png)
+
+If you have enjoyed the content i have added to the game over the years please consider showing support
+
+[![Foo](https://i.imgur.com/v2Jk4qf.png)](paypal.me/dubwise56)
+
+[![Foo](https://i.imgur.com/h2zFmKV.png)](https://ko-fi.com/T6T6MYO0)
+
+[![Foo](https://i.imgur.com/5Szqiqo.png)](https://www.patreon.com/dubwise56)
