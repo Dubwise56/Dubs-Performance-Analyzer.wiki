@@ -6,7 +6,7 @@ To open the analyzer click the spyglass icon on the main tabs, or set a keybind 
 ![](https://i.imgur.com/8nzh2zA.png)
 
 
-Patches that fix and optimize are performed when the game loads, patches that log stats are made when the analyzer is first opened.
+Patches that fix and optimize are performed when the game loads, patches that log stats are made when each profiling mode is first clicked on.
 
 ### Analyzing
 
@@ -16,9 +16,9 @@ The analyzing is broken up into 3 main sections, Tick, Update and GUI.
 
 Tick is anything in the game that updates on a game tick, which is affected by the game speed setting.
 
-Update is anything that updates once per frame and is not affected by game speed.
+Update is anything that updates once per frame and is not affected by game speed, basically 1 frame
 
-GUI which is things that can run more than once per frame, but get logged once per update.
+GUI is windows buttons text and so on which can run more than once per frame, but get logged once per frame.
 
 ### Optimizations & fixes
 
