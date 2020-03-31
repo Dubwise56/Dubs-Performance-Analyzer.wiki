@@ -20,6 +20,14 @@ Update is anything that updates once per frame and is not affected by game speed
 
 GUI is windows buttons text and so on which can run more than once per frame, but get logged once per frame.
 
+Once you select a profiling mode it will start logging, each profiler mode is a custom little job to break down the games code and time specific parts, the label will usually have some reference to show if its code from a mod or from the game
+
+![](https://i.imgur.com/Z8RcSTp.png)
+
+The first alert has the namespace "Rimatomics" which means its from my mod Rimatomics, the second has RimWorld meaning its from the game. The way its displayed varies between profiling modes.
+
+The main things to check first is the Alerts profiler and the Jobgiver_Work profiler, Alerts run constantly once a second each, and can often eat a lot of ms and generally slow the game down, the Jobgiver_work is the job that finds some work for a pawn, this will spike a lot as it runs and looks for something to do.
+
 ### Optimizations & fixes
 
 On the home tab there are several optimizations and fixes for issues in the game, these may help reduce cpu usage and improve frame rates.
