@@ -22,19 +22,20 @@ GUI is windows buttons text and so on which can run more than once per frame, bu
 
 ### Optimizations & fixes
 
-Under the tools tab there are several optimizations and fixes for issues in the game, these may help reduce memory and cpu usage and improve frame rates.
+On the home tab there are several optimizations and fixes for issues in the game, these may help reduce cpu usage and improve frame rates.
 
 ### Alerts
 
-To disable specific alerts that are not needed and or consume too much cpu time, open the Alerts tab under Update and control (ctrl) click to toggle alerts on and off, black highlight means its off.
+To disable specific alerts that are not needed and or consume too much cpu time, enable the Override alerts toggle on the Home tab, then open the Alerts tab under Update and toggle alerts on and off.
 
-![](https://i.imgur.com/AKXhlX6.png)
+![](https://i.imgur.com/a2EV5c6.png)
+
 
 ### Graph
 
 Select an item in the list to show the graph, the yellow line is the full history of saved times for that profile, spikes = bad. The grey line is the total amount of memory usage over time which can help track garbage production.
 
-![](https://i.imgur.com/FfXousH.png)
+![](https://i.imgur.com/Nw7lTwY.png)
 
 ### GC
 
