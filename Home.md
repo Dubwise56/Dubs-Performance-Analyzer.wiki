@@ -33,15 +33,15 @@ To disable specific alerts that are not needed and or consume too much cpu time,
 
 ### Graph
 
-Select an item in the list to show the graph, the yellow line is the full history of saved times for that profile, spikes = bad. The grey line is the total amount of memory usage over time which can help track garbage production.
+Select an item in the list to show the graph, the line is the full history of saved times for that profile, spikes = bad, so does consistently high ms, for reference 60fps is 16.66ms per frame.
 
 ![](https://i.imgur.com/Nw7lTwY.png)
 
 ### GC
 
-While the analyzer is open this message may appear every few minutes or seconds along with a stutter in the game, this is when the game runs its garbage collection to clean up unused objects in memory, the analyzer simply shows when it happens and how much memory was in use when it did, many things in the game produce garbage from GUI to objects ticking, its up to the developer or modder to reduce the amount of garbage their code produces to help reduce the frequency of garbage collection.
+In 1.0 the garbage collection would run every few seconds and cause big stutters, this is no longer a problem in 1.1
 
-![](https://i.imgur.com/GinXBaW.png)
+![](https://i.imgur.com/cYPfQAr.png)
 
 
 If you have enjoyed the content i have added to the game over the years please consider showing support
