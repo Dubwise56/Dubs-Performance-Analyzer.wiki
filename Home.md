@@ -6,7 +6,7 @@ To open the analyzer click the spyglass icon on the main tabs, or set a keybind 
 ![](https://i.imgur.com/8nzh2zA.png)
 
 
-Patches that fix and optimize are performed when the game loads, patches that log stats are made when each profiling mode is first clicked on.
+Patches that fix and optimize are performed when the game loads, patches that log times are made when each profiling mode is first clicked on.
 
 ### Analyzing
 
