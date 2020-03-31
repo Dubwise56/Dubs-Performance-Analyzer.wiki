@@ -41,7 +41,7 @@ To disable specific alerts that are not needed and or consume too much cpu time,
 
 ### Graph
 
-Select an item in the list to show the graph, the line is the full history of saved times for that profile, spikes = bad, so does consistently high ms, for reference 60fps is 16.66ms per frame.
+Select an item in the list to show the graph, the line is the full history of saved times for that profile, if you mouse over the line it will show the ms and the call count which is how many times the method was run on that update or tick. spikes = bad, so does consistently high ms, for reference 60fps is 16.66ms per frame.
 
 ![](https://i.imgur.com/Nw7lTwY.png)
 
