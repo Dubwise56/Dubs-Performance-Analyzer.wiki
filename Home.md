@@ -1,10 +1,10 @@
 ### Welcome to the Dubs-Performance-Analyzer wiki!
 
 
-To open the analyzer you must set a keybind in the games keybind settings
+To open the analyzer click the spyglass icon on the main tabs, or set a keybind in the games keybind settings
 
-![](https://i.imgur.com/FzGyfuB.png)
-![](https://i.imgur.com/atFgimL.png)
+![](https://i.imgur.com/8nzh2zA.png)
+
 
 Patches that fix and optimize are performed when the game loads, patches that log stats are made when the analyzer is first opened.
 
